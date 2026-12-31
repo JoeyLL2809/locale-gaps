@@ -1,0 +1,7 @@
+{
+  "nav": { "home": "Start", "scores": "Wyniki" },
+  "greeting": "Witaj, {name}!",
+  "goals_one": "{{count}} gol",
+  "goals_few": "{{count}} gole",
+  "goals_other": "{{count}} gola"
+}

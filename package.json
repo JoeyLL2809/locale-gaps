@@ -1,0 +1,18 @@
+{
+  "name": "locale-gaps",
+  "version": "0.1.0",
+  "description": "Find missing, empty and broken translations in JSON locale files. No dependencies.",
+  "type": "module",
+  "bin": { "locale-gaps": "src/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node src/cli.js examples/locales --base en"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["i18n", "l10n", "translations", "locale", "i18next", "cli"],
+  "author": "JoeyLL2809",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/JoeyLL2809/locale-gaps.git" }
+}

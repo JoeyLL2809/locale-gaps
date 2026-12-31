@@ -1,0 +1,6 @@
+{
+  "nav": { "home": "Home", "scores": "Scores" },
+  "greeting": "Welcome, {name}!",
+  "goals_one": "{{count}} goal",
+  "goals_other": "{{count}} goals"
+}
