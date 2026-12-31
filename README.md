@@ -1,6 +1,7 @@
 # locale-gaps
 
 Find missing, empty and broken translations in JSON locale files. No dependencies.
+I started this project because my football news site, Kickwire, is published in six languages, and I want an easy way to spot missing translations.
 
 ## Use
 
